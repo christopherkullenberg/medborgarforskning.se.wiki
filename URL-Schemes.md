@@ -111,15 +111,24 @@ https://medborgarforskning.se/
 2. 
 
 
-#Blog
+# Blog
+
 https://medborgarforskning.se/blog
+
 - paginated list of posts
+
 https://medborgarforskning.se/blog/<YYYY>/<MM>/<DD>/<Title>
+
 https://medborgarforskning.se/blog/<YYYY>/<MM>/<DD>
+
 - posts from this day
+
 https://medborgarforskning.se/blog/<YYYY>/<MM>
+
 - posts from this month
+
 https://medborgarforskning.se/blog/<YYYY>
+
 - posts from this year
 
 #Blog - Models
