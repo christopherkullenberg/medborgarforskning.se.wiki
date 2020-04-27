@@ -117,7 +117,7 @@ https://medborgarforskning.se/
 
 - paginated list of posts
 
-https://medborgarforskning.se/blog/<YYYY>/<MM>/<DD>/<Title>
+``https://medborgarforskning.se/blog/<YYYY>/<MM>/<DD>/<Title>``
 
 https://medborgarforskning.se/blog/<YYYY>/<MM>/<DD>
 
