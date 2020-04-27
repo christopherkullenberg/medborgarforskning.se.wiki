@@ -7,7 +7,7 @@ Key concepts:
 # Dev variant site
 https://dev.medborgarforskning.se/
 
-# Prodcution URL
+# Production URL
 https://medborgarforskning.se/
 
 #Projects
@@ -76,7 +76,7 @@ https://medborgarforskning.se/profile
 -- Affiliation (one or more possible)
 -- URLs (one or more possible) Limit to (5? links - depending on design layout impact. use in personal profile)
 -- Image field - store reference to their uploaded image
--- Image field metadat
+-- Image field metadata
 
 
 # authentication
