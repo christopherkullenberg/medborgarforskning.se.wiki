@@ -1,22 +1,27 @@
 # ARCS URL Paths
 
 Key concepts:
-- Paths rely on their app, but may handoff to another or call another in their view
--
+- Paths rely on the app, but may handoff to another or call another in a view
+- Keep apps specific to a task
 
-# Dev variant site
+# Meta URL Schemes
+## Dev variant site
 https://dev.medborgarforskning.se/
 
-# Production URL
+## Production URL
 https://medborgarforskning.se/
 
-#Projects
+# Django App URL Schemes
+
+## Projects
 https://medborgarforskning.se/projects/
 https://medborgarforskning.se/project/<projectID>/
 
 
-#Projects Models # match to EU-Citizen Science and extended with ARCS additional fields
-    # Database information
+### Projects App Models 
+Objective to to make this reusable - match CitSci Metadata Groups EU-Citizen Science and extended with ARCS additional fields
+# Database information
+#### Project Model -TODO move to db schema
   creator = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE)
     dateCreated = models.DateTimeField('Created date', auto_now=True)
     dateUpdated = models.DateTimeField('Updated date', auto_now=True)
@@ -60,13 +65,13 @@ https://medborgarforskning.se/project/<projectID>/
     originUID = models.CharField(max_length=200)
 
 
-#Users - aka People
+## Users - aka People
 https://medborgarforskning.se/profile
 https://medborgarforskning.se/profile/<userid>
 https://medborgarforskning.se/profile/<userid>/settings
 https://medborgarforskning.se/profile
 
-#Users - Models
+### Users - Models - move to DB schema & merge model
 - CustomUsers Model
 --username (built in - do not make public - used as login option)
 -- UUID - for profile unique ID not tied to database ID
@@ -79,7 +84,7 @@ https://medborgarforskning.se/profile
 -- Image field metadata
 
 
-# authentication
+## authentication
 https://medborgarforskning.se/accounts/login
 https://medborgarforskning.se/accounts/logout
 https://medborgarforskning.se/accounts/signup
@@ -88,7 +93,7 @@ https://medborgarforskning.se/accounts/email
 
 
 
-#Static and Media
+## Static and Media
 https://medborgarforskning.se/static/
 https://medborgarforskning.se/static/img
 https://medborgarforskning.se/static/css
@@ -97,7 +102,7 @@ https://medborgarforskning.se/static/script
 https://medborgarforskning.se/media # user uploaded media
 
 
-#Products
+## Products
 https://medborgarforskning.se/publications
 - shows all publications
 https://medborgarforskning.se/publications/papers
@@ -111,7 +116,7 @@ https://medborgarforskning.se/
 2. 
 
 
-# Blog
+## Blog
 
 ``https://medborgarforskning.se/blog``
 
@@ -131,13 +136,13 @@ https://medborgarforskning.se/
 
 - posts from this year
 
-## Blog - Models
+### Blog - Models - move to DB schema and merge
 
 1. BlogPost
 2. BlogAuthor -> USER mapped
 
 
-# Static Pages
+## Static Pages
 1. Page
 2. PageAuthor
 3. Tags
@@ -145,18 +150,18 @@ https://medborgarforskning.se/
 
 
 
-# Search
+## Search
 https://medborgarforskning.se/search/
 https://medborgarforskning.se/search/results
 
 
-# Map
+## Map
 https://medborgarforskning.se/visuals/
 https://medborgarforskning.se/visuals/map
 https://medborgarforskning.se/visuals/graph
 
 
-# API
+## API
 https://medborgarforskning.se/api/
 https://medborgarforskning.se/api/list/ #lists api
 https://medborgarforskning.se/api/<api name>/<version>
