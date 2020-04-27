@@ -119,19 +119,19 @@ https://medborgarforskning.se/
 
 ``https://medborgarforskning.se/blog/<YYYY>/<MM>/<DD>/<Title>``
 
-https://medborgarforskning.se/blog/<YYYY>/<MM>/<DD>
+``https://medborgarforskning.se/blog/<YYYY>/<MM>/<DD>``
 
 - posts from this day
 
-https://medborgarforskning.se/blog/<YYYY>/<MM>
+``https://medborgarforskning.se/blog/<YYYY>/<MM>``
 
 - posts from this month
 
-https://medborgarforskning.se/blog/<YYYY>
+``https://medborgarforskning.se/blog/<YYYY>``
 
 - posts from this year
 
-#Blog - Models
+## Blog - Models
 
 1. BlogPost
 2. BlogAuthor -> USER mapped
