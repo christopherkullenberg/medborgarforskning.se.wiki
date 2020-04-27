@@ -113,7 +113,7 @@ https://medborgarforskning.se/
 
 # Blog
 
-´´https://medborgarforskning.se/blog´´
+``https://medborgarforskning.se/blog``
 
 - paginated list of posts
 
