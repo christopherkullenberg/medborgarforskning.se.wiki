@@ -102,12 +102,15 @@ https://medborgarforskning.se/static/script
 https://medborgarforskning.se/media # user uploaded media
 
 
-## Products
+## Publications
 https://medborgarforskning.se/publications
 - shows all publications
-https://medborgarforskning.se/publications/papers
+
+https://medborgarforskning.se/publications/articles
 - shows papers
+
 https://medborgarforskning.se/publications/books
+
 https://medborgarforskning.se/
 
 #Products - Models
