@@ -3,13 +3,19 @@ ToDo: - merged with README.md documentation - Notes WIP
 # Deploying the Docker hosting containers
 ## Building images
 docker-compose up --build
+- 1st run requires extra steps to init certificates (see install.sh comments) 
+
+## Shutdown of images
+docker-compose down
 
 # Workflows
 ## Workflows for people with repo commit access
 
+### New Feature Branches
 Create New Branch for work off of Master of feature or task name
 
 `git branch featurename`
+- naming convention: descriptive of feature in development on that branch
 
 ### Merging to master
 1. Merge latest Master to branch 
@@ -29,11 +35,18 @@ Verify the site is working by running tests again after resolving conflicts.
 
 `git push origin master`
 
+### Tagging Scheme
+- Release version + details found in README.md in repo root
 
 
 # Translations
+## Collect strings from templates for translation 
 Run in the Django App top level - ie ArcsSystem/
 
 `python manage.py makemessages`
 
-`python manage.py compilemessages`
+Text files with strings for translation will be generated to 
+
+## Generate translations for use in templates once translated
+`python manage.py compilemessages` ArcsSystem/locale/
+
