@@ -1,7 +1,20 @@
 ToDo: - merged with README.md documentation - Notes WIP
 
+# Local dev without docker
+## cd to ArcsSystem directory where Pipfile is located
+-`pipenv install`
+-`pipenv shell`
+You should now be in the configured virtual environment for the django app
+
+## Static File changes
+-`python manage.py collectstatic` - path /var/www/arcs_collected_static/static/ needs to be created and accessible by the local server (or change the STATIC_ROOT path in settings, but then you'll need to make sure  not to commit settings.py while this value is different)
+
+## Running the Local Server 
+While in the virtual env at ArcsSystem/ directory level
+-`python manage.py runserver` should run a local server - defaults should be 127.0.0.1:8000/
+
 # Deploying the Docker hosting containers
-## Building images
+## Building images - not necessary for local dev 
 docker-compose up --build
 - 1st run requires extra steps to init certificates (see install.sh comments) 
 
