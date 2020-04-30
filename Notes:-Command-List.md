@@ -8,7 +8,7 @@ cd to ArcsSystem directory where Pipfile is located
 You should now be in the configured virtual environment for the django app
 
 ## Static File changes and reading for serving
--`python manage.py collectstatic` - path /var/www/arcs_collected_static/static/ needs to be created and accessible by the local server (or change the STATIC_ROOT path in settings, but then you'll need to make sure  not to commit settings.py while this value is different)
+-`python manage.py collectstatic` - path /var/www/arcs_collected_static/static/ needs to be created and accessible by the local server - check permissions!
 
 ## Running the Local Server 
 While in the virtual env at ArcsSystem/ directory level
