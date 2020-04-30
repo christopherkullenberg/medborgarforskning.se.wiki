@@ -12,9 +12,12 @@ Create New Branch for work off of Master of feature or task name
 `git branch featurename`
 
 ### Merging to master
-1. Run tests: `python manage.py test`
-1. Request review of feature in chat
-2. If approved proceed with merge and resolve conflicts:
+1. Merge latest Master to branch 
+- while in branch - `git pull origin master`
+- resolve any conflicts with merge on the branch
+2. Run tests: `python manage.py test`
+3. Request review of feature in dev team chat
+4. If approved proceed with merge and resolve conflicts:
 
 `git checkout master`
 
@@ -22,7 +25,7 @@ Create New Branch for work off of Master of feature or task name
 
 `git merge branchname`
 
-Verify the site is working - run tests again after resolving conflicts.
+Verify the site is working by running tests again after resolving conflicts.
 
 `git push origin master`
 
