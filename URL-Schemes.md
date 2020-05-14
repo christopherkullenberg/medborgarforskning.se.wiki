@@ -21,67 +21,16 @@ https://medborgarforskning.se/project/<projectID>/
 ### Projects App Models 
 Objective to to make this reusable - match CitSci Metadata Groups EU-Citizen Science and extended with ARCS additional fields
 # Database information
-#### Project Model -TODO move to db schema
-  creator = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE)
-    dateCreated = models.DateTimeField('Created date', auto_now=True)
-    dateUpdated = models.DateTimeField('Updated date', auto_now=True)
-    origin = models.CharField(max_length=100)
-    # Basic Project Information
-    name = models.CharField(max_length=200)
-    aim = models.CharField(max_length=2000)
-    description = models.CharField(max_length=3000)
-    keywords = models.ManyToManyField(Keyword)
-  status = models.ForeignKey(Status, on_delete=models.CASCADE)
-    start_date = models.DateTimeField('Start date',null=True, blank=True)
-    end_date = models.DateTimeField('End date',null=True, blank=True)
-    topic = models.ManyToManyField(Topic)
-    url = models.CharField(max_length=200)
-    # Contact person info
-    author = models.CharField(max_length=100, null=True, blank=True)
-    author_email =  models.CharField(max_length=100)
-    # Images and communications
-    image1 = models.ImageField(upload_to='images/', max_length=300)
-    imageCredit1 = models.CharField(max_length=300, null=True, blank=True)
-    # image2 = models.ImageField(upload_to='images/', max_length=300,null=True, blank=True)
-    imageCredit2 = models.CharField(max_length=300)
-    image3 = models.ImageField(upload_to='images/', max_length=300,null=True, blank=True)
-    imageCredit3 = models.CharField(max_length=300, null=True, blank=True)
-    # Geography
-    latitude = models.DecimalField(max_digits=9,decimal_places=6)
-    longitude = models.DecimalField(max_digits=9,decimal_places=6)
-    country = CountryField()
-    # Personal and Organizational Affiliates
-    host = models.CharField(max_length=200)
-    # Supplementary information for Citizen Science
-    howToParticipate = models.CharField(max_length=2000)
-    doingAtHome      = models.BooleanField(null=True, default=False)
-    equipment = models.CharField(max_length=2000)
-    # Funding
-  fundingBody = models.ForeignKey(FundingBody, on_delete=models.CASCADE,null=True, blank=True)
-    fundingProgram = models.CharField(max_length=500)
-    # Origin information
-  originDatabase = models.ForeignKey(OriginDatabase, on_delete=models.CASCADE,null=True, blank=True)
-    originURL = models.CharField(max_length=200)
-    originUID = models.CharField(max_length=200)
-
+https://medborgarforskning.se/project/
+https://medborgarforskning.se/project/add/
+https://medborgarforskning.se/project/search/
+https://medborgarforskning.se/project/<int:pk>/
 
 ## Users - aka People
 https://medborgarforskning.se/profile
 https://medborgarforskning.se/profile/<userid>
 https://medborgarforskning.se/profile/<userid>/settings
 https://medborgarforskning.se/profile
-
-### Users - Models - move to DB schema & merge model
-- CustomUsers Model
---username (built in - do not make public - used as login option)
--- UUID - for profile unique ID not tied to database ID
--- ORCID - 
--- First Name
--- Last Name
--- Affiliation (one or more possible)
--- URLs (one or more possible) Limit to (5? links - depending on design layout impact. use in personal profile)
--- Image field - store reference to their uploaded image
--- Image field metadata
 
 
 ## authentication
