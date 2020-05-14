@@ -141,12 +141,19 @@ geographicExtent (geojson centroid and boundary)
 ******Users App******  
 #Person (User)  
 -PersonID  
+-username (built in - do not make public - used as login option)
+-- UUID - for profile unique ID not tied to database ID
 -WikidataMatchID  
 -ORCID  
 -First Name  
 -Last Name  
--Affiliations  
+- Affiliation (one or more possible)
 -Permissions_Roles  
+
+#Profile
+-- URLs (one or more possible) Limit to (5? links - depending on design layout impact. use in personal profile)
+-- Image field - store reference to their uploaded image
+-- Image field metadata
   
   
 ******Publicaitons App******  
