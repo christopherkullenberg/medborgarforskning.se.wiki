@@ -22,6 +22,11 @@ docker-compose up --build
 ## Shutdown of images
 docker-compose down
 
+## Redeploying of djangoapp
+docker stop ARCSCore
+docker-compose up -d --no-deps --build djangoapp
+docker start ARCSCore
+
 # Workflows
 ## Workflows for people with repo commit access
 
