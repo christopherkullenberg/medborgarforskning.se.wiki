@@ -16,16 +16,18 @@ While in the virtual env at ArcsSystem/ directory level
 
 # Deploying the Docker hosting containers
 ## Building images - not necessary for local dev 
-docker-compose up --build
+`docker-compose up --build -d`
 - 1st run requires extra steps to init certificates (see install.sh comments) 
 
 ## Shutdown of images
-docker-compose down
+`docker-compose down`
 
 ## Redeploying of djangoapp
-docker stop ARCSCore
-docker-compose up -d --no-deps --build djangoapp
-docker start ARCSCore
+`docker stop ARCSCore`
+
+`docker-compose up -d --no-deps --build djangoapp`
+
+`docker start ARCSCore`
 
 # Workflows
 ## Workflows for people with repo commit access
